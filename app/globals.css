@@ -1,0 +1,30 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary: #0f4c5c;
+  --primary-light: #1a6b7c;
+  --accent: #c9a227;
+  --accent-light: #e0b83d;
+  --warm: #e8dcc4;
+}
+
+body {
+  @apply bg-white text-slate-800 antialiased;
+}
+
+@layer components {
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-lg bg-primary px-6 py-3 font-medium text-white transition hover:bg-primary-light focus:outline-none focus:ring-2 focus:ring-primary focus:ring-offset-2;
+  }
+  .btn-accent {
+    @apply inline-flex items-center justify-center rounded-lg bg-accent px-6 py-3 font-medium text-primary transition hover:bg-accent-light focus:outline-none focus:ring-2 focus:ring-accent focus:ring-offset-2;
+  }
+  .section-heading {
+    @apply font-display text-3xl font-semibold text-primary md:text-4xl;
+  }
+  .prose-custom {
+    @apply text-slate-600 leading-relaxed;
+  }
+}
